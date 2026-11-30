@@ -1,0 +1,28 @@
+{
+  "name": "K-Drama KissKH (Patched)",
+  "version": "1.0.1",
+  "scrapers": [
+    {
+      "id": "kisskh-fixed",
+      "name": "💋 KissKH (Fixed)",
+      "description": "K-Drama streams & English subtitles via kisskh.co",
+      "version": "1.0.1",
+      "author": "Michat88 (patched)",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/kisskh.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://i.postimg.cc/2yLnTzPP/kisskh.jpg",
+      "contentLanguage": [
+        "ko"
+      ]
+    }
+  ]
+}
