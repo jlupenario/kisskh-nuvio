@@ -1,12 +1,12 @@
 {
   "name": "K-Drama KissKH (Patched)",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "scrapers": [
     {
       "id": "kisskh-fixed",
       "name": "💋 KissKH (Fixed)",
       "description": "K-Drama streams & English subtitles via kisskh.co",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "author": "Michat88 (patched)",
       "supportedTypes": [
         "movie",
